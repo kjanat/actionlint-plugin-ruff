@@ -5,7 +5,7 @@ go 1.27.2
 toolchain go1.27.4
 
 require (
-	actionlint.kjanat.dev/v2 v2.0.0-20261128231729-90fb78066725
+	actionlint.kjanat.dev/v2 v2.0.0-20261203020216-c7b326eacf39
 	github.com/kjanat/wazero v1.12.2
 )
 
