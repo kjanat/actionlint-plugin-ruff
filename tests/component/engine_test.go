@@ -7,6 +7,7 @@ import (
 	"encoding/hex"
 	"encoding/json"
 	"os"
+	"os/exec"
 	"path/filepath"
 	"strings"
 	"testing"
@@ -47,14 +48,8 @@ func TestPackagedScriptEngineComponent(t *testing.T) {
 	if declaration.TemplateContract != scriptengine.TemplateEffectsContract {
 		t.Fatalf("missing template semantics: %q", declaration.TemplateContract)
 	}
-	wit, err := os.ReadFile("../../vendor/actionlint-extension-api/wit/script-engine.wit")
-	if err != nil {
-		t.Fatal(err)
-	}
-	normalizedWIT := bytes.ReplaceAll(wit, []byte("\r\n"), []byte("\n"))
-	contract := sha256.Sum256(normalizedWIT)
-	if declaration.WITSHA256 != hex.EncodeToString(contract[:]) {
-		t.Fatal("packaged component does not identify the vendored WIT revision")
+	if declaration.WITSHA256 != pinnedScriptEngineWITChecksum(t) {
+		t.Fatalf("packaged WIT checksum disagrees with the pinned SDK: %s", declaration.WITSHA256)
 	}
 	checksums, err := os.ReadFile(filepath.Join(directory, "SHA256SUMS"))
 	if err != nil {
@@ -144,6 +139,20 @@ func TestPackagedScriptEngineComponent(t *testing.T) {
 			checkWorkflow(t, ctx, presentationIndependentBackend{engine}, "renamed-check")
 		})
 	}
+}
+
+func pinnedScriptEngineWITChecksum(t *testing.T) string {
+	t.Helper()
+	moduleDir, err := exec.CommandContext(t.Context(), "go", "list", "-mod=readonly", "-m", "-f", "{{.Dir}}", "actionlint.kjanat.dev/v2").Output()
+	if err != nil {
+		t.Fatalf("locate pinned actionlint module: %v", err)
+	}
+	wit, err := os.ReadFile(filepath.Join(strings.TrimSpace(string(moduleDir)), "plugins", "sdk", "rust", "wit", "script-engine.wit"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	digest := sha256.Sum256(bytes.ReplaceAll(wit, []byte("\r\n"), []byte("\n")))
+	return hex.EncodeToString(digest[:])
 }
 
 func checkWorkflow(t *testing.T, ctx context.Context, backend scriptengine.Backend, wantCode string) {
