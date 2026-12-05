@@ -17,12 +17,12 @@ name = "componentize"
 path = "src/bin/componentize.rs"
 
 [dependencies]
-actionlint-extension-api = { git = "https://github.com/kjanat/actionlint", rev = "c7b326eacf39bfd51200a333753cb2eb6f282b3c" }
+actionlint-extension-api = { git = "https://github.com/kjanat/actionlint", rev = "e856c2fc6a7b5946798c2dfa240a3a6671088837" }
 actionlint-plugin-ruff   = { path = "../..", default-features = false }
 serde_json               = "1.0"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-actionlint-extension-api = { git = "https://github.com/kjanat/actionlint", rev = "c7b326eacf39bfd51200a333753cb2eb6f282b3c", features = [
+actionlint-extension-api = { git = "https://github.com/kjanat/actionlint", rev = "e856c2fc6a7b5946798c2dfa240a3a6671088837", features = [
   "package"
 ] }
 wit-component            = "0.264.0"

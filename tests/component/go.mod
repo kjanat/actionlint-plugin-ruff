@@ -4,7 +4,7 @@ go 1.27.2
 
 toolchain go1.27.4
 
-require actionlint.kjanat.dev/v2 v2.0.0-20261203020216-c7b326eacf39
+require actionlint.kjanat.dev/v2 v2.0.0-20261205140101-a5e0a517edab
 
 require (
 	github.com/bmatcuk/doublestar/v4 v4.10.3 // indirect
