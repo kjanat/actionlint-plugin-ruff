@@ -3,7 +3,7 @@
 
 [tools]
 "github:kjanat/runner"    = "0.28.0"
-"github:rvben/rumdl"      = "0.3.10"
+"github:rvben/rumdl"      = "0.3.11"
 "github:tombi-toml/tombi" = "1.11.4"
 deno                      = "2.9.8"
 go                        = "1.27.4"
