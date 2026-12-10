@@ -7,7 +7,7 @@
 "github:tombi-toml/tombi" = "1.11.4"
 deno                      = "2.9.9"
 go                        = "1.27.4"
-golangci-lint             = "2.15.0"
+golangci-lint             = "2.16.0"
 "github:kjanat/kprint"    = "latest"
 
 [tools."github:WebAssembly/binaryen"]
