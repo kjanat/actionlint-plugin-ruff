@@ -2,7 +2,7 @@ module actionlint.kjanat.dev/v2/plugins/ruff/tests/component
 
 go 1.27.2
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require actionlint.kjanat.dev/v2 v2.0.0-20261208182722-d29047242d3a
 
