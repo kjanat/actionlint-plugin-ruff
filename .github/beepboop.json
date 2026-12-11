@@ -24,7 +24,7 @@
         }
       ],
       "workflows": {
-        "release": {
+        "observe-release": {
           "file": "release.yml",
           "mode": "observe",
           "ref": "refs/tags/v*",
@@ -35,6 +35,7 @@
         "strategy": "managed",
         "workflow": {
           "setup": {
+            "job": "prepare",
             "commands": "rustup toolchain install\ncargo update --workspace"
           },
           "file": "prepare-release.yml",
@@ -43,7 +44,7 @@
         "versionLands": "via-version-pr",
         "versionPrMerge": "squash"
       },
-      "promote": {
+      "release": {
         "publishWhen": "version-pr-merged",
         "workflow": {
           "setup": {
