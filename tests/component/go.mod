@@ -4,7 +4,7 @@ go 1.27.2
 
 toolchain go1.27.4
 
-require actionlint.kjanat.dev/v2 v2.0.0-20261210010820-8512f5c5ff5f
+require actionlint.kjanat.dev/v2 v2.0.0-20261212143045-47b5ea667ac0
 
 require (
 	github.com/bmatcuk/doublestar/v4 v4.10.7 // indirect
@@ -16,10 +16,10 @@ require (
 	github.com/itchyny/timefmt-go v0.1.9 // indirect
 	github.com/kjanat/go-yaml/v4 v4.0.0-rc.7 // indirect
 	github.com/kjanat/wacogo v0.3.9 // indirect
-	github.com/kjanat/wazero v1.12.2 // indirect
+	github.com/kjanat/wazero v1.12.3 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/mattn/go-runewidth v0.0.32 // indirect
+	github.com/mattn/go-runewidth v0.0.33 // indirect
 	github.com/mattn/go-shellwords v1.0.17 // indirect
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/opencontainers/image-spec v1.1.1 // indirect
