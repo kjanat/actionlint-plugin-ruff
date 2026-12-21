@@ -57,7 +57,7 @@ jobs:
         run: cargo test --locked --manifest-path tests/rust-host/Cargo.toml;
           cargo clippy --locked --manifest-path tests/rust-host/Cargo.toml --all-targets -- -D warnings
       - name: Formatting
-        uses: kjanat/dprint-check@v3
+        uses: kjanat/dprint-check@v4
       - name: Record tested package digest
         id: package
         run: python3 -B scripts/release.py verify
