@@ -4,23 +4,24 @@ go 1.27.2
 
 toolchain go1.27.4
 
-require actionlint.kjanat.dev/v2 v2.0.0-20261210010820-8512f5c5ff5f
+require actionlint.kjanat.dev/v2 v2.0.0-20261224150354-b3338e253751
 
 require (
 	github.com/bmatcuk/doublestar/v4 v4.10.7 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/fatih/color v1.19.0 // indirect
-	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
+	github.com/go-viper/mapstructure/v2 v2.6.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
-	github.com/itchyny/gojq v0.12.20 // indirect
+	github.com/itchyny/gojq v0.12.21 // indirect
 	github.com/itchyny/timefmt-go v0.1.9 // indirect
+	github.com/kjanat/git-remote-refs v0.9.1 // indirect
 	github.com/kjanat/go-yaml/v4 v4.0.0-rc.7 // indirect
-	github.com/kjanat/wacogo v0.3.9 // indirect
-	github.com/kjanat/wazero v1.12.2 // indirect
+	github.com/kjanat/wacogo v0.8.0 // indirect
+	github.com/kjanat/wazero v1.12.4 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/mattn/go-runewidth v0.0.32 // indirect
-	github.com/mattn/go-shellwords v1.0.17 // indirect
+	github.com/mattn/go-runewidth v0.0.34 // indirect
+	github.com/mattn/go-shellwords v1.0.18 // indirect
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/opencontainers/image-spec v1.1.1 // indirect
 	github.com/oras-project/oras-go/v3 v3.1.0 // indirect

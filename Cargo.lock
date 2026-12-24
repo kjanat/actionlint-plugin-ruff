@@ -5,7 +5,7 @@ version = 4
 [[package]]
 name = "actionlint-extension-api"
 version = "0.2.0"
-source = "git+https://github.com/kjanat/actionlint?rev=8512f5c5ff5f94f29063212904499398416d87dd#8512f5c5ff5f94f29063212904499398416d87dd"
+source = "git+https://github.com/kjanat/actionlint?rev=b3338e253751738118ca35fcbea10ecbba46b864#b3338e253751738118ca35fcbea10ecbba46b864"
 dependencies = [
  "serde",
  "serde_json",
